@@ -794,7 +794,22 @@ grammar:[
   tb:{h:["Từ để hỏi","Nghĩa"],rows:[["wer","ai"],["was","cái gì"],["wo","ở đâu"],["woher","từ đâu"],["wohin","đi đâu"],["wann","khi nào"],["wie","như thế nào"],["warum","tại sao"]]},
   ex:[["Woher kommst du?","Bạn từ đâu đến?"],["Wann beginnt der Kurs?","Khi nào khóa học bắt đầu?"],["Sprechen Sie Englisch?","Ông/bà có nói tiếng Anh không?"]]},
  {t:"Phủ định: nicht và kein",r:"<b>kein / keine</b> phủ định danh từ (thay cho ein / eine hoặc danh từ không có mạo từ). <b>nicht</b> phủ định động từ, tính từ hoặc cả câu.",
-  ex:[["Ich habe kein Auto.","Tôi không có xe hơi."],["Das ist keine Wohnung, das ist ein Zimmer.","Đây không phải căn hộ, đây là một phòng."],["Ich komme heute nicht.","Hôm nay tôi không đến."],["Das ist nicht teuer.","Cái này không đắt."]]}
+  ex:[["Ich habe kein Auto.","Tôi không có xe hơi."],["Das ist keine Wohnung, das ist ein Zimmer.","Đây không phải căn hộ, đây là một phòng."],["Ich komme heute nicht.","Hôm nay tôi không đến."],["Das ist nicht teuer.","Cái này không đắt."]]},
+ {t:"Đại từ nhân xưng",r:"Đại từ thay cho danh từ. Chú ý: <b>er / sie / es</b> đi theo <b>giống của danh từ</b>, không phải theo người hay vật.",
+  tb:{h:["Đại từ","Nghĩa"],rows:[["ich","tôi"],["du","bạn (thân mật)"],["er","anh ấy / nó (danh từ giống đực)"],["sie","cô ấy / nó (danh từ giống cái)"],["es","nó (danh từ giống trung)"],["wir","chúng tôi, chúng ta"],["ihr","các bạn"],["sie","họ"],["Sie","ông, bà, anh, chị (lịch sự)"]]},
+  ex:[["Das ist Herr Müller. Er ist Lehrer.","Đây là ông Müller. Ông ấy là giáo viên."],["Die Lampe ist neu. Sie ist schön.","Cái đèn mới. Nó đẹp."],["Das Kind spielt. Es ist fünf Jahre alt.","Đứa bé đang chơi. Bé năm tuổi."]],
+  tip:"Viết hoa Sie = lịch sự; viết thường sie = cô ấy hoặc họ. Động từ giúp phân biệt: sie ist (cô ấy) – sie sind (họ)."},
+ {t:"Mạo từ sở hữu: mein, dein, Ihr …",r:"Mạo từ sở hữu đứng trước danh từ và có đuôi giống <b>ein / eine</b>: giống đực và trung không có đuôi, giống cái và số nhiều thêm <b>-e</b>.",
+  tb:{h:["Ngôi","đực / trung","cái / số nhiều"],rows:[["ich","mein","meine"],["du","dein","deine"],["er / es","sein","seine"],["sie (cô ấy)","ihr","ihre"],["wir","unser","unsere"],["ihr","euer","eure"],["sie / Sie","ihr / Ihr","ihre / Ihre"]]},
+  ex:[["Das ist mein Bruder.","Đây là anh trai tôi."],["Wo ist deine Tasche?","Túi của bạn đâu?"],["Ist das Ihr Auto?","Đây có phải xe của ông/bà không?"],["Unsere Kinder gehen zur Schule.","Các con chúng tôi đi học."]]},
+ {t:"Số nhiều của danh từ",r:"Tiếng Đức có nhiều cách tạo số nhiều. Mạo từ số nhiều luôn là <b>die</b>. Hãy học danh từ cùng với dạng số nhiều.",
+  tb:{h:["Đuôi","Số ít","Số nhiều"],rows:[["-e","der Tag","die Tage"],["-n / -en","die Frau","die Frauen"],["-er (+ umlaut)","das Kind / das Buch","die Kinder / die Bücher"],["-s","das Auto","die Autos"],["chỉ thêm umlaut","der Apfel","die Äpfel"],["không đổi","der Lehrer","die Lehrer"]]},
+  ex:[["Ich habe zwei Kinder.","Tôi có hai con."],["Die Äpfel sind frisch.","Những quả táo còn tươi."]],
+  tip:"Danh từ giống cái thường thêm -n/-en (die Lampe – die Lampen). Từ mượn tiếng Anh thường thêm -s (das Handy – die Handys)."},
+ {t:"Giới từ thời gian: am, um, im",r:"<b>am</b> + ngày và buổi, <b>um</b> + giờ, <b>im</b> + tháng và mùa.",
+  tb:{h:["Giới từ","Dùng với","Ví dụ"],rows:[["am","ngày trong tuần, buổi","am Montag, am Abend"],["um","giờ","um acht Uhr"],["im","tháng, mùa","im Mai, im Winter"],["von … bis","khoảng thời gian","von neun bis fünf"]]},
+  ex:[["Der Kurs ist am Dienstag um zehn Uhr.","Khóa học vào thứ Ba lúc 10 giờ."],["Im Sommer fliege ich nach Vietnam.","Mùa hè tôi bay về Việt Nam."],["Ich arbeite von acht bis vier.","Tôi làm việc từ 8 giờ đến 4 giờ."]],
+  tip:"Ngoại lệ: in der Nacht (vào ban đêm)."}
 ],
 info:[
  {e:"🤝",t:"„Sie“ hay „du“?",d:"Dùng <b>Sie</b> (lịch sự) với người lạ, ở cơ quan, bác sĩ, nơi làm việc. Dùng <b>du</b> với bạn bè, gia đình, trẻ em. Nếu không chắc, hãy dùng <b>Sie</b>."},
@@ -849,7 +864,21 @@ grammar:[
   ex:[["Ich lerne Deutsch, weil ich in Deutschland arbeite.","Tôi học tiếng Đức vì tôi làm việc ở Đức."],["Ich glaube, dass er krank ist.","Tôi nghĩ rằng anh ấy bị ốm."],["Wenn das Wetter gut ist, gehen wir spazieren.","Nếu thời tiết đẹp, chúng ta đi dạo."]]},
  {t:"So sánh tính từ",r:"So sánh hơn: thêm <b>-er</b> (+ als); so sánh nhất: <b>am …-sten</b>. Nhiều tính từ ngắn thêm umlaut. So sánh bằng: <b>so … wie</b>.",
   tb:{h:["Tính từ","Hơn","Nhất"],rows:[["klein","kleiner","am kleinsten"],["groß","größer","am größten"],["alt","älter","am ältesten"],["gut","besser","am besten"],["viel","mehr","am meisten"],["gern","lieber","am liebsten"]]},
-  ex:[["Berlin ist größer als Hamburg.","Berlin lớn hơn Hamburg."],["Ich trinke lieber Tee als Kaffee.","Tôi thích uống trà hơn cà phê."],["Er ist so groß wie ich.","Anh ấy cao bằng tôi."]]}
+  ex:[["Berlin ist größer als Hamburg.","Berlin lớn hơn Hamburg."],["Ich trinke lieber Tee als Kaffee.","Tôi thích uống trà hơn cà phê."],["Er ist so groß wie ich.","Anh ấy cao bằng tôi."]]},
+ {t:"Giới từ hai cách: Wo? hay Wohin?",r:"Các giới từ <b>in, an, auf, unter, über, vor, hinter, neben, zwischen</b> đi với <b>Dativ</b> khi hỏi <b>Wo?</b> (ở đâu – đứng yên) và với <b>Akkusativ</b> khi hỏi <b>Wohin?</b> (đi đâu – chuyển động).",
+  tb:{h:["Câu hỏi","Cách","Ví dụ"],rows:[["Wo?","Dativ","Das Buch liegt auf dem Tisch."],["Wohin?","Akkusativ","Ich lege das Buch auf den Tisch."],["Wo?","Dativ","Ich bin in der Küche."],["Wohin?","Akkusativ","Ich gehe in die Küche."]]},
+  ex:[["Das Bild hängt an der Wand.","Bức tranh treo trên tường."],["Ich hänge das Bild an die Wand.","Tôi treo bức tranh lên tường."],["Die Katze sitzt unter dem Stuhl.","Con mèo ngồi dưới ghế."]],
+  tip:"Cặp động từ hay gặp: liegen – legen, stehen – stellen, hängen – hängen, sitzen – setzen."},
+ {t:"Câu mệnh lệnh (Imperativ)",r:"Dùng để yêu cầu, hướng dẫn hoặc khuyên. Động từ đứng đầu câu. Thêm <b>bitte</b> cho lịch sự.",
+  tb:{h:["Nguyên mẫu","Sie","du","ihr"],rows:[["kommen","Kommen Sie!","Komm!","Kommt!"],["machen","Machen Sie!","Mach!","Macht!"],["nehmen","Nehmen Sie!","Nimm!","Nehmt!"],["sein","Seien Sie!","Sei!","Seid!"]]},
+  ex:[["Nehmen Sie bitte Platz.","Xin mời ông/bà ngồi."],["Mach bitte das Licht aus!","Tắt đèn giúp mình nhé!"],["Sei pünktlich!","Hãy đúng giờ!"]],
+  tip:"Với du: bỏ -st của động từ ngôi du (du nimmst → Nimm!). Động từ tách: Ruf mich an!"},
+ {t:"Đuôi tính từ sau der / die / das",r:"Khi tính từ đứng trước danh từ và sau mạo từ xác định, đuôi chỉ là <b>-e</b> hoặc <b>-en</b>. Nhớ quy tắc: Nominativ số ít → <b>-e</b>; Akkusativ giống cái/trung → <b>-e</b>; còn lại → <b>-en</b>.",
+  tb:{h:["Cách","đực","cái","trung","số nhiều"],rows:[["Nom.","der neue Tisch","die neue Lampe","das neue Auto","die neuen Stühle"],["Akk.","den neuen Tisch","die neue Lampe","das neue Auto","die neuen Stühle"],["Dat.","dem neuen Tisch","der neuen Lampe","dem neuen Auto","den neuen Stühlen"]]},
+  ex:[["Der kleine Junge spielt.","Cậu bé nhỏ đang chơi."],["Ich kaufe den roten Pullover.","Tôi mua cái áo len màu đỏ."],["Wir wohnen in der alten Wohnung.","Chúng tôi sống trong căn hộ cũ."]]},
+ {t:"Thì tương lai với werden",r:"<b>werden</b> (vị trí 2) + nguyên mẫu (cuối câu) dùng cho dự định, lời hứa và dự đoán. Khi đã có từ chỉ thời gian, người Đức hay dùng thì hiện tại.",
+  tb:{h:["Ngôi","werden"],rows:[["ich","werde"],["du","wirst"],["er / sie / es","wird"],["wir","werden"],["ihr","werdet"],["sie / Sie","werden"]]},
+  ex:[["Ich werde nächstes Jahr die B1-Prüfung machen.","Năm sau tôi sẽ thi B1."],["Es wird morgen regnen.","Ngày mai trời sẽ mưa."],["Morgen fahre ich nach Berlin.","Ngày mai tôi đi Berlin (thì hiện tại cũng được)."]]}
 ],
 info:[
  {e:"📝",t:"Đăng ký cư trú (Anmeldung)",d:"Sau khi chuyển đến nhà mới, bạn phải đăng ký ở <b>Bürgeramt</b> trong vòng <b>2 tuần</b>. Cần mang hộ chiếu và giấy xác nhận của chủ nhà (<b>Wohnungsgeberbestätigung</b>)."},
@@ -898,7 +927,20 @@ grammar:[
  {t:"Câu bị động (Passiv)",r:"Câu bị động nhấn mạnh <b>hành động</b>, không phải người làm: <b>werden</b> (vị trí 2) + <b>Partizip II</b> (cuối câu). Người làm có thể thêm bằng <b>von</b> + Dativ.",
   ex:[["Das Formular wird ausgefüllt.","Mẫu đơn được điền."],["Die Post wird um zehn Uhr gebracht.","Thư được mang đến lúc 10 giờ."],["Das Haus wurde 1990 gebaut.","Ngôi nhà được xây năm 1990."]]},
  {t:"Cách 2 – Genitiv",r:"<b>Genitiv</b> chỉ sở hữu (của ai) và đi sau giới từ như <b>wegen</b> (vì), <b>trotz</b> (mặc dù), <b>während</b> (trong khi). Giống đực / trung: <b>des</b> + danh từ thêm -s / -es; giống cái / số nhiều: <b>der</b>.",
-  ex:[["Das ist das Auto meines Vaters.","Đây là xe của bố tôi."],["Wegen des Wetters bleiben wir zu Hause.","Vì thời tiết, chúng tôi ở nhà."],["Trotz des Regens gehen wir spazieren.","Mặc dù trời mưa, chúng tôi vẫn đi dạo."]]}
+  ex:[["Das ist das Auto meines Vaters.","Đây là xe của bố tôi."],["Wegen des Wetters bleiben wir zu Hause.","Vì thời tiết, chúng tôi ở nhà."],["Trotz des Regens gehen wir spazieren.","Mặc dù trời mưa, chúng tôi vẫn đi dạo."]]},
+ {t:"Thì quá khứ hoàn thành (Plusquamperfekt)",r:"Diễn tả việc xảy ra <b>trước</b> một việc khác trong quá khứ: <b>hatte / war</b> + Partizip II. Hay đi với <b>nachdem</b> (sau khi).",
+  ex:[["Nachdem ich gegessen hatte, ging ich spazieren.","Sau khi ăn xong, tôi đi dạo."],["Als wir ankamen, war der Zug schon abgefahren.","Khi chúng tôi đến nơi, tàu đã chạy mất rồi."],["Sie hatte vorher nie Deutsch gelernt.","Trước đó cô ấy chưa bao giờ học tiếng Đức."]],
+  tip:"Câu có nachdem: mệnh đề nachdem dùng Plusquamperfekt, mệnh đề chính dùng Präteritum hoặc Perfekt."},
+ {t:"zu + nguyên mẫu, um … zu, damit",r:"Nhiều động từ và cụm từ đi với <b>zu + nguyên mẫu</b> ở cuối câu. <b>um … zu</b> chỉ mục đích khi chủ ngữ giống nhau; <b>damit</b> khi chủ ngữ khác nhau.",
+  tb:{h:["Cấu trúc","Ví dụ"],rows:[["Es ist wichtig, … zu …","Es ist wichtig, regelmäßig zu üben."],["Ich habe keine Zeit, … zu …","Ich habe keine Zeit, einzukaufen."],["um … zu (cùng chủ ngữ)","Ich lerne Deutsch, um hier zu arbeiten."],["damit (khác chủ ngữ)","Ich spreche langsam, damit du mich verstehst."]]},
+  ex:[["Vergiss nicht, den Antrag abzugeben.","Đừng quên nộp đơn."],["Er spart Geld, um ein Auto zu kaufen.","Anh ấy tiết kiệm tiền để mua xe."]],
+  tip:"Với động từ tách, zu nằm giữa: anzurufen, einzukaufen, abzugeben."},
+ {t:"Từ nối: deshalb, trotzdem, obwohl, weil",r:"<b>deshalb</b> (vì vậy) và <b>trotzdem</b> (dù vậy) đứng ở vị trí 1 của câu chính → động từ ngay sau. <b>weil</b> (vì) và <b>obwohl</b> (mặc dù) mở mệnh đề phụ → động từ cuối câu.",
+  tb:{h:["Từ nối","Nghĩa","Vị trí động từ"],rows:[["deshalb / deswegen","vì vậy","vị trí 2"],["trotzdem","dù vậy, vẫn","vị trí 2"],["weil","vì","cuối câu"],["obwohl","mặc dù","cuối câu"]]},
+  ex:[["Ich bin krank, deshalb bleibe ich zu Hause.","Tôi bị ốm, vì vậy tôi ở nhà."],["Es regnet, trotzdem gehen wir joggen.","Trời mưa, dù vậy chúng tôi vẫn đi chạy bộ."],["Obwohl ich müde bin, lerne ich noch.","Mặc dù mệt, tôi vẫn còn học."]]},
+ {t:"Động từ đi với giới từ",r:"Nhiều động từ luôn đi cùng một giới từ cố định – cần học thuộc cả cụm. Hỏi về vật: <b>wo(r)- + giới từ</b>; trả lời: <b>da(r)- + giới từ</b>.",
+  tb:{h:["Động từ","Nghĩa"],rows:[["warten auf + Akk.","chờ đợi"],["denken an + Akk.","nghĩ đến"],["sich interessieren für","quan tâm đến"],["sich freuen auf / über","mong chờ / vui về"],["Angst haben vor + Dat.","sợ"],["teilnehmen an + Dat.","tham gia"]]},
+  ex:[["Ich warte auf den Bus.","Tôi đang chờ xe buýt."],["Worauf wartest du? – Darauf, dass der Regen aufhört.","Bạn đang chờ gì? – Chờ cho tạnh mưa."],["Sie nimmt an einem Kurs teil.","Cô ấy tham gia một khóa học."]]}
 ],
 info:[
  {e:"🚑",t:"Số điện thoại khẩn cấp",d:"<b>112</b>: cấp cứu và cứu hỏa · <b>110</b>: cảnh sát · <b>116 117</b>: bác sĩ trực ngoài giờ (khi phòng khám đóng cửa nhưng không phải cấp cứu)."},
@@ -944,7 +986,18 @@ grammar:[
  {t:"Phân từ làm tính từ",r:"<b>Partizip I</b> (nguyên mẫu + <b>-d</b>): hành động <b>đang diễn ra</b>. <b>Partizip II</b>: hành động <b>đã hoàn thành</b> hoặc bị động. Cả hai dùng như tính từ trước danh từ.",
   ex:[["das schlafende Kind","đứa trẻ đang ngủ"],["die steigenden Preise","giá cả đang tăng"],["das gekochte Ei","quả trứng đã luộc"],["der reparierte Wagen","chiếc xe đã được sửa"]]},
  {t:"Giới từ đi với Genitiv",r:"Trong văn viết trang trọng, nhiều giới từ đi với <b>Genitiv</b>: <b>aufgrund</b> (do), <b>innerhalb</b> (trong vòng), <b>außerhalb</b> (bên ngoài), <b>statt</b> (thay vì), <b>bezüglich</b> (liên quan đến).",
-  ex:[["Aufgrund der hohen Kosten wurde das Projekt gestoppt.","Do chi phí cao, dự án đã bị dừng."],["Bitte antworten Sie innerhalb einer Woche.","Xin vui lòng trả lời trong vòng một tuần."],["Statt eines Briefes schrieb er eine E-Mail.","Thay vì viết thư, anh ấy viết email."]]}
+  ex:[["Aufgrund der hohen Kosten wurde das Projekt gestoppt.","Do chi phí cao, dự án đã bị dừng."],["Bitte antworten Sie innerhalb einer Woche.","Xin vui lòng trả lời trong vòng một tuần."],["Statt eines Briefes schrieb er eine E-Mail.","Thay vì viết thư, anh ấy viết email."]]},
+ {t:"Phỏng đoán với werden và Futur II",r:"<b>werden</b> + nguyên mẫu (thường có <b>wohl</b>, <b>sicher</b>) diễn tả phỏng đoán ở hiện tại. <b>Futur II</b> (werden + Partizip II + haben/sein) phỏng đoán về việc đã xảy ra.",
+  ex:[["Er wird wohl krank sein.","Chắc anh ấy bị ốm."],["Sie wird den Zug verpasst haben.","Chắc cô ấy đã lỡ tàu."],["Bis Freitag werden wir das Projekt abgeschlossen haben.","Đến thứ Sáu chúng tôi sẽ hoàn thành dự án."]]},
+ {t:"Động từ khuyết thiếu mang nghĩa chủ quan",r:"Động từ khuyết thiếu còn dùng để diễn tả <b>mức độ chắc chắn</b> hoặc <b>lời đồn</b> – rất hay gặp trên báo chí.",
+  tb:{h:["Cấu trúc","Ý nghĩa","Ví dụ"],rows:[["muss","gần như chắc chắn","Er muss zu Hause sein."],["dürfte","có lẽ, khá chắc","Das dürfte stimmen."],["kann / könnte","có thể","Sie könnte recht haben."],["soll","nghe nói (người khác nói)","Der Film soll gut sein."],["will","tự nhận (có thể không đúng)","Er will nichts gesehen haben."]]},
+  ex:[["Das Licht ist an. Sie muss da sein.","Đèn đang bật. Chắc chắn cô ấy ở nhà."],["Der Politiker soll Steuern hinterzogen haben.","Nghe nói chính trị gia đó đã trốn thuế."]]},
+ {t:"Mệnh đề phụ: indem, sodass, ohne dass, anstatt",r:"Các liên từ này giúp câu văn B2 chính xác hơn. Động từ đứng cuối mệnh đề phụ; <b>ohne … zu</b> và <b>anstatt … zu</b> dùng khi cùng chủ ngữ.",
+  tb:{h:["Liên từ","Nghĩa"],rows:[["indem","bằng cách"],["sodass / so …, dass","đến nỗi, cho nên"],["ohne dass / ohne … zu","mà không"],["anstatt dass / anstatt … zu","thay vì"]]},
+  ex:[["Man lernt eine Sprache am besten, indem man viel spricht.","Học ngôn ngữ tốt nhất là bằng cách nói nhiều."],["Es regnete stark, sodass das Spiel abgesagt wurde.","Trời mưa to, đến nỗi trận đấu bị hủy."],["Er ging, ohne sich zu verabschieden.","Anh ấy đi mà không chào tạm biệt."],["Anstatt zu lernen, sah sie fern.","Thay vì học, cô ấy xem tivi."]]},
+ {t:"Các dạng thay thế bị động",r:"Văn phong trang trọng thường thay câu bị động bằng: <b>sein + zu + nguyên mẫu</b> (phải / có thể), <b>sich lassen</b> + nguyên mẫu (có thể), hoặc tính từ đuôi <b>-bar</b>.",
+  tb:{h:["Dạng","Ví dụ","Nghĩa"],rows:[["sein + zu","Der Antrag ist bis Freitag einzureichen.","Đơn phải được nộp trước thứ Sáu."],["sich lassen","Das Problem lässt sich lösen.","Vấn đề có thể giải quyết được."],["-bar","Das Problem ist lösbar.","Vấn đề có thể giải quyết được."]]},
+  ex:[["Die Unterlagen sind vollständig mitzubringen.","Phải mang đầy đủ giấy tờ."],["Der Fehler lässt sich leicht beheben.","Lỗi này có thể sửa dễ dàng."],["Das Wasser ist nicht trinkbar.","Nước này không uống được."]]}
 ],
 info:[
  {e:"✉️",t:"Thư trang trọng",d:"Mở đầu: <b>Sehr geehrte Damen und Herren,</b> (khi không biết tên) hoặc <b>Sehr geehrte Frau Schmidt,</b>. Kết thúc: <b>Mit freundlichen Grüßen</b> + tên. Sau dấu phẩy, câu đầu viết thường."},
@@ -1014,7 +1067,33 @@ A1:{lessons:[
   [1,"Seit gestern.","Từ hôm qua."],
   [0,"Hier sind Tabletten. Nehmen Sie dreimal am Tag eine Tablette.","Đây là thuốc viên. Ông uống mỗi ngày ba lần, mỗi lần một viên."],
   [1,"Danke. Was kostet das?","Cảm ơn. Cái này giá bao nhiêu?"],
-  [0,"Sechs Euro fünfzig. Gute Besserung!","6 euro 50. Chúc ông mau khỏe!"]]}
+  [0,"Sechs Euro fünfzig. Gute Besserung!","6 euro 50. Chúc ông mau khỏe!"]]},
+ {t:"Ở siêu thị",s:"Mai tìm đồ trong siêu thị.",p:["Mai","Mitarbeiter"],l:[
+  [0,"Entschuldigung, wo finde ich Milch?","Xin lỗi, sữa ở đâu ạ?"],
+  [1,"Die Milch ist im Kühlregal, dort hinten links.","Sữa ở tủ lạnh, phía sau bên trái."],
+  [0,"Danke. Und wo ist der Reis?","Cảm ơn. Còn gạo ở đâu ạ?"],
+  [1,"Reis finden Sie in Gang drei.","Gạo ở dãy số ba."],
+  [0,"Haben Sie auch Tüten?","Ở đây có túi không ạ?"],
+  [1,"Ja, an der Kasse. Eine Tüte kostet zwanzig Cent.","Có, ở quầy thu ngân. Một túi giá 20 xu."],
+  [0,"Vielen Dank!","Cảm ơn nhiều!"]]},
+ {t:"Hẹn đi cà phê",s:"Tom gọi điện cho Lan để hẹn gặp.",p:["Tom","Lan"],l:[
+  [0,"Hallo Lan, hier ist Tom. Hast du am Samstag Zeit?","Chào Lan, Tom đây. Thứ Bảy bạn có rảnh không?"],
+  [1,"Am Samstag? Ja, am Nachmittag habe ich Zeit.","Thứ Bảy à? Có, buổi chiều mình rảnh."],
+  [0,"Gehen wir zusammen ins Café?","Mình đi cà phê nhé?"],
+  [1,"Gern! Um wie viel Uhr?","Được đấy! Mấy giờ?"],
+  [0,"Um drei Uhr? Im Café am Markt.","Ba giờ nhé? Ở quán cà phê cạnh chợ."],
+  [1,"Okay, um drei. Bis Samstag!","Ok, ba giờ. Hẹn thứ Bảy!"],
+  [0,"Tschüss, bis dann!","Chào nhé, hẹn gặp lại!"]]},
+ {t:"Đăng ký khóa học tiếng Đức",s:"Anh Vũ đăng ký học ở trường ngôn ngữ.",p:["Sekretärin","Herr Vu"],l:[
+  [1,"Guten Tag, ich möchte einen Deutschkurs machen.","Xin chào, tôi muốn học một khóa tiếng Đức."],
+  [0,"Gern. Wie ist Ihr Name, bitte?","Vâng. Xin cho biết tên anh?"],
+  [1,"Vu, Thanh Vu.","Vũ, Thành Vũ."],
+  [0,"Wie schreibt man das?","Viết thế nào ạ?"],
+  [1,"V – U. Und der Vorname: T – H – A – N – H.","V – U. Còn tên: T – H – A – N – H."],
+  [0,"Danke. Und wie ist Ihre Telefonnummer?","Cảm ơn. Số điện thoại của anh là gì?"],
+  [1,"Null eins sieben sechs, zwei drei vier fünf, sechs sieben acht.","0176 2345 678."],
+  [0,"Der Kurs beginnt am Montag um neun Uhr in Raum zwölf.","Khóa học bắt đầu thứ Hai lúc 9 giờ ở phòng 12."],
+  [1,"Vielen Dank! Auf Wiedersehen.","Cảm ơn nhiều! Tạm biệt."]]}
 ]},
 A2:{lessons:[
  {id:"nganhang",tab:"Ngân hàng & bưu điện",title:"Ngân hàng và bưu điện",sub:"Mở tài khoản, rút tiền, gửi bưu phẩm.",items:[
@@ -1077,7 +1156,33 @@ A2:{lessons:[
   [1,"Der Zug fährt um acht Uhr fünfzehn von Gleis vier. Sie müssen in Hannover umsteigen.","Tàu chạy lúc 8 giờ 15 từ đường ray số 4. Chị phải đổi tàu ở Hannover."],
   [0,"Gibt es auch eine direkte Verbindung?","Có chuyến đi thẳng không?"],
   [1,"Ja, um neun Uhr dreißig, aber die ist etwas teurer.","Có, lúc 9 giờ 30, nhưng đắt hơn một chút."],
-  [0,"Dann nehme ich den Zug um acht Uhr fünfzehn.","Vậy tôi lấy chuyến 8 giờ 15."]]}
+  [0,"Dann nehme ich den Zug um acht Uhr fünfzehn.","Vậy tôi lấy chuyến 8 giờ 15."]]},
+ {t:"Mở tài khoản ngân hàng",s:"Chị Ngô mở tài khoản tại ngân hàng.",p:["Bankangestellte","Frau Ngo"],l:[
+  [1,"Guten Tag, ich möchte ein Girokonto eröffnen.","Xin chào, tôi muốn mở một tài khoản thanh toán."],
+  [0,"Gern. Haben Sie Ihren Ausweis und Ihre Meldebescheinigung dabei?","Vâng. Chị có mang theo giấy tờ tùy thân và giấy xác nhận cư trú không?"],
+  [1,"Ja, hier bitte.","Có, đây ạ."],
+  [0,"Möchten Sie auch eine Bankkarte?","Chị có muốn làm thẻ ngân hàng không?"],
+  [1,"Ja, gern. Kostet das Konto etwas?","Có ạ. Tài khoản có mất phí không?"],
+  [0,"Das Konto kostet vier Euro im Monat.","Tài khoản mất 4 euro mỗi tháng."],
+  [1,"In Ordnung. Wann bekomme ich die Karte?","Được ạ. Khi nào tôi nhận được thẻ?"],
+  [0,"In etwa einer Woche per Post. Die PIN kommt in einem separaten Brief.","Khoảng một tuần qua bưu điện. Mã PIN được gửi trong một lá thư riêng."]]},
+ {t:"Đổi hàng ở cửa hàng quần áo",s:"Lan muốn đổi chiếc quần bị chật.",p:["Verkäuferin","Lan"],l:[
+  [1,"Guten Tag, ich möchte diese Hose umtauschen. Sie ist zu klein.","Xin chào, tôi muốn đổi chiếc quần này. Nó bị chật."],
+  [0,"Haben Sie den Kassenbon dabei?","Chị có mang hóa đơn không?"],
+  [1,"Ja, hier ist er.","Có, đây ạ."],
+  [0,"Welche Größe brauchen Sie?","Chị cần cỡ nào?"],
+  [1,"Größe 38, bitte.","Cỡ 38 ạ."],
+  [0,"Hier, bitte. Die Umkleidekabine ist dort drüben.","Đây ạ. Phòng thử đồ ở đằng kia."],
+  [1,"Die passt perfekt. Die nehme ich.","Chiếc này vừa vặn. Tôi lấy chiếc này."],
+  [0,"Schön! Dann tausche ich sie Ihnen gleich um.","Tốt quá! Vậy tôi đổi cho chị ngay."]]},
+ {t:"Làm quen với hàng xóm",s:"Minh vừa chuyển đến và gặp hàng xóm ở cầu thang.",p:["Herr Fischer","Minh"],l:[
+  [0,"Guten Abend! Sind Sie neu hier?","Chào buổi tối! Anh mới chuyển đến à?"],
+  [1,"Ja, ich bin letzte Woche eingezogen. Ich heiße Minh.","Vâng, tôi chuyển đến tuần trước. Tôi tên là Minh."],
+  [0,"Herzlich willkommen! Ich bin Herr Fischer aus dem zweiten Stock.","Chào mừng anh! Tôi là ông Fischer ở tầng hai."],
+  [1,"Freut mich. Wo kann man hier gut einkaufen?","Rất vui được gặp ông. Ở đây mua sắm ở đâu tiện ạ?"],
+  [0,"Der Supermarkt ist gleich um die Ecke. Und samstags gibt es einen Markt.","Siêu thị ở ngay góc phố. Và thứ Bảy có chợ phiên."],
+  [1,"Danke für den Tipp!","Cảm ơn ông đã chỉ!"],
+  [0,"Gern. Wenn Sie Hilfe brauchen, klingeln Sie einfach.","Không có gì. Nếu cần giúp, anh cứ bấm chuông nhé."]]}
 ]},
 B1:{lessons:[
  {id:"nail",tab:"Tiệm nail",title:"Làm việc ở tiệm nail",sub:"Nhiều người Việt ở Đức làm nghề này – từ vựng để nói chuyện với khách.",items:[
@@ -1142,7 +1247,35 @@ B1:{lessons:[
   [1,"Das freut mich. Gibt es auch Probleme?","Tôi mừng quá. Có vấn đề gì không ạ?"],
   [0,"In Deutsch könnte sie noch etwas mehr lesen. Vielleicht können Sie zu Hause zusammen Bücher lesen.","Môn tiếng Đức cháu nên đọc thêm một chút. Có lẽ chị có thể cùng cháu đọc sách ở nhà."],
   [1,"Das ist eine gute Idee. Können Sie uns Bücher empfehlen?","Ý hay đấy. Cô có thể giới thiệu sách cho chúng tôi không?"],
-  [0,"Gern, ich gebe Ihnen eine Liste mit.","Được chứ, tôi sẽ đưa chị một danh sách."]]}
+  [0,"Gern, ich gebe Ihnen eine Liste mit.","Được chứ, tôi sẽ đưa chị một danh sách."]]},
+ {t:"Ở Sở Lao động (Agentur für Arbeit)",s:"Anh Đinh mất việc và đến gặp chuyên viên tư vấn.",p:["Beraterin","Herr Dinh"],l:[
+  [1,"Guten Tag, ich habe meine Stelle verloren und suche eine neue Arbeit.","Xin chào, tôi bị mất việc và đang tìm việc mới."],
+  [0,"Haben Sie sich schon arbeitslos gemeldet?","Anh đã đăng ký thất nghiệp chưa?"],
+  [1,"Ja, letzte Woche online.","Rồi, tuần trước qua mạng."],
+  [0,"Gut. Was haben Sie bisher beruflich gemacht?","Tốt. Trước đây anh làm nghề gì?"],
+  [1,"Ich war fünf Jahre als Lagerist tätig.","Tôi làm nhân viên kho năm năm."],
+  [0,"Haben Sie einen Staplerschein?","Anh có chứng chỉ lái xe nâng không?"],
+  [1,"Nein, leider nicht.","Tiếc là không."],
+  [0,"Wir könnten Ihnen eine Weiterbildung anbieten. Danach sind Ihre Chancen deutlich besser.","Chúng tôi có thể cho anh tham gia một khóa đào tạo. Sau đó cơ hội của anh sẽ tốt hơn nhiều."],
+  [1,"Das klingt gut. Wie lange dauert die Weiterbildung?","Nghe hay đấy. Khóa đào tạo kéo dài bao lâu?"],
+  [0,"Ungefähr vier Wochen, und die Kosten übernehmen wir.","Khoảng bốn tuần, và chúng tôi chi trả chi phí."]]},
+ {t:"Khiếu nại hóa đơn điện thoại",s:"Chị Hà gọi tổng đài vì hóa đơn cao bất thường.",p:["Frau Ha","Kundenservice"],l:[
+  [0,"Guten Tag, ich habe eine Frage zu meiner Rechnung. Sie ist viel höher als sonst.","Xin chào, tôi có câu hỏi về hóa đơn. Nó cao hơn mọi khi rất nhiều."],
+  [1,"Einen Moment, ich schaue nach … Sie haben Gespräche ins Ausland geführt.","Chị chờ một chút, tôi kiểm tra … Chị đã gọi ra nước ngoài."],
+  [0,"Ich habe nur nach Vietnam telefoniert, aber über eine App mit WLAN.","Tôi chỉ gọi về Việt Nam, nhưng qua ứng dụng dùng wifi."],
+  [1,"Dann prüfen wir das genauer. Eventuell war das WLAN nicht verbunden.","Vậy chúng tôi sẽ kiểm tra kỹ hơn. Có thể lúc đó wifi không kết nối."],
+  [0,"Ich möchte, dass der Betrag korrigiert wird, falls es ein Fehler war.","Tôi muốn số tiền được điều chỉnh nếu có sai sót."],
+  [1,"Selbstverständlich. Wir melden uns innerhalb von fünf Werktagen.","Tất nhiên. Chúng tôi sẽ liên hệ lại trong vòng năm ngày làm việc."],
+  [0,"Könnten Sie mir das bitte schriftlich bestätigen?","Anh có thể xác nhận bằng văn bản cho tôi không?"],
+  [1,"Natürlich, Sie bekommen gleich eine E-Mail.","Tất nhiên, chị sẽ nhận được email ngay."]]},
+ {t:"Đi khám vì mất ngủ",s:"Chị Hoàng kể với bác sĩ gia đình về giấc ngủ.",p:["Ärztin","Frau Hoang"],l:[
+  [0,"Was führt Sie zu mir?","Chị đến khám vì chuyện gì?"],
+  [1,"Ich schlafe seit Wochen schlecht und bin den ganzen Tag müde.","Mấy tuần nay tôi ngủ không ngon và mệt cả ngày."],
+  [0,"Haben Sie im Moment viel Stress?","Dạo này chị có căng thẳng nhiều không?"],
+  [1,"Ja, bei der Arbeit und auch in der Familie.","Có, ở chỗ làm và cả trong gia đình."],
+  [0,"Ich mache eine Blutuntersuchung. Außerdem empfehle ich Ihnen, abends kein Handy mehr zu benutzen.","Tôi sẽ cho xét nghiệm máu. Ngoài ra tôi khuyên chị buổi tối không dùng điện thoại nữa."],
+  [1,"Brauche ich Medikamente?","Tôi có cần uống thuốc không?"],
+  [0,"Zunächst nicht. Kommen Sie in zwei Wochen wieder, dann besprechen wir die Ergebnisse.","Trước mắt thì không. Hai tuần nữa chị quay lại, khi đó chúng ta trao đổi về kết quả."]]}
 ]},
 B2:{lessons:[
  {id:"truyenthong",tab:"Truyền thông",title:"Truyền thông và công nghệ",sub:"Internet, mạng xã hội và kỹ thuật số.",items:[
@@ -1191,7 +1324,32 @@ B2:{lessons:[
   [0,"Sehr gut. Gibt es Risiken, die wir berücksichtigen müssen?","Rất tốt. Có rủi ro nào chúng ta cần cân nhắc không?"],
   [1,"Ja, falls der Kunde weitere Änderungen wünscht, könnte sich der Abgabetermin verschieben.","Có, nếu khách hàng muốn thay đổi thêm, hạn nộp có thể bị lùi lại."],
   [0,"Dann sollten wir das frühzeitig mit dem Kunden klären. Können Sie das übernehmen?","Vậy chúng ta nên làm rõ sớm với khách hàng. Anh đảm nhận việc đó được không?"],
-  [1,"Selbstverständlich. Ich melde mich morgen beim Kunden und gebe Ihnen Bescheid.","Tất nhiên rồi. Ngày mai tôi sẽ liên lạc với khách hàng và báo lại cho chị."]]}
+  [1,"Selbstverständlich. Ich melde mich morgen beim Kunden und gebe Ihnen Bescheid.","Tất nhiên rồi. Ngày mai tôi sẽ liên lạc với khách hàng và báo lại cho chị."]]},
+ {t:"Tư vấn công nhận bằng cấp",s:"Anh Trần muốn được công nhận bằng kỹ sư từ Việt Nam.",p:["Beraterin","Herr Tran"],l:[
+  [1,"Ich habe in Vietnam Elektrotechnik studiert und möchte meinen Abschluss anerkennen lassen.","Tôi học ngành kỹ thuật điện ở Việt Nam và muốn được công nhận bằng cấp."],
+  [0,"Je nach Beruf ist dafür eine andere Stelle zuständig. Bei Ingenieuren ist das meist die Ingenieurkammer des Bundeslandes.","Tùy ngành nghề mà cơ quan phụ trách khác nhau. Với kỹ sư thường là Hội kỹ sư của bang."],
+  [1,"Welche Unterlagen muss ich einreichen?","Tôi phải nộp những giấy tờ gì?"],
+  [0,"Beglaubigte Übersetzungen Ihres Diploms und der Fächerübersicht sowie einen tabellarischen Lebenslauf.","Bản dịch công chứng bằng tốt nghiệp và bảng điểm các môn, cùng sơ yếu lý lịch dạng bảng."],
+  [1,"Wie lange dauert das Verfahren?","Thủ tục kéo dài bao lâu?"],
+  [0,"In der Regel bis zu drei Monate, sobald die Unterlagen vollständig vorliegen.","Thường tối đa ba tháng, kể từ khi hồ sơ đầy đủ."],
+  [1,"Und was passiert, wenn mein Abschluss nur teilweise anerkannt wird?","Nếu bằng của tôi chỉ được công nhận một phần thì sao?"],
+  [0,"Dann können Sie die Unterschiede durch eine Anpassungsqualifizierung ausgleichen.","Khi đó anh có thể bù phần khác biệt bằng một khóa đào tạo bổ sung."]]},
+ {t:"Giải quyết mâu thuẫn trong nhóm",s:"Trưởng nhóm nói chuyện với Linh về căng thẳng với đồng nghiệp.",p:["Teamleiter","Linh"],l:[
+  [0,"Linh, ich habe den Eindruck, dass es zwischen Ihnen und Herrn Koch Spannungen gibt.","Linh, tôi có cảm giác giữa chị và anh Koch đang có căng thẳng."],
+  [1,"Ehrlich gesagt, ja. Er gibt mir Aufgaben oft erst kurz vor Feierabend.","Thành thật mà nói thì có. Anh ấy thường giao việc cho tôi ngay sát giờ về."],
+  [0,"Haben Sie ihn schon darauf angesprochen?","Chị đã nói với anh ấy về chuyện này chưa?"],
+  [1,"Noch nicht direkt. Ich wollte keinen Streit provozieren.","Chưa nói thẳng. Tôi không muốn gây ra cãi vã."],
+  [0,"Das verstehe ich. Wie wäre es, wenn wir uns zu dritt zusammensetzen?","Tôi hiểu. Hay là ba chúng ta cùng ngồi lại nói chuyện?"],
+  [1,"Das fände ich sinnvoll, solange das Gespräch sachlich bleibt.","Tôi thấy như vậy là hợp lý, miễn là cuộc nói chuyện khách quan."],
+  [0,"Selbstverständlich. Ziel ist eine klare Regelung, mit der alle gut arbeiten können.","Tất nhiên. Mục tiêu là có một quy định rõ ràng để mọi người đều làm việc tốt."]]},
+ {t:"Phỏng vấn trên radio về hội nhập",s:"Một người dẫn chương trình phỏng vấn chị Bùi, sống ở Berlin 20 năm.",p:["Moderatorin","Frau Bui"],l:[
+  [0,"Frau Bui, Sie leben seit zwanzig Jahren in Berlin. Was bedeutet Integration für Sie?","Chị Bùi, chị sống ở Berlin đã hai mươi năm. Hội nhập có ý nghĩa gì với chị?"],
+  [1,"Für mich heißt Integration nicht, die eigene Herkunft aufzugeben, sondern Teil der Gesellschaft zu werden.","Với tôi, hội nhập không có nghĩa là từ bỏ nguồn gốc, mà là trở thành một phần của xã hội."],
+  [0,"Was war für Sie die größte Hürde?","Trở ngại lớn nhất với chị là gì?"],
+  [1,"Zweifellos die Sprache. Ohne Deutschkenntnisse war ich ständig auf andere angewiesen.","Chắc chắn là ngôn ngữ. Không biết tiếng Đức, tôi luôn phải phụ thuộc vào người khác."],
+  [0,"Was würden Sie Menschen raten, die gerade erst angekommen sind?","Chị khuyên gì cho những người vừa mới đến?"],
+  [1,"Möglichst früh Kontakte zu knüpfen – auch wenn man dabei Fehler macht. Niemand erwartet Perfektion.","Hãy kết nối càng sớm càng tốt – kể cả khi còn mắc lỗi. Không ai đòi hỏi sự hoàn hảo."],
+  [0,"Vielen Dank für das Gespräch.","Cảm ơn chị về cuộc trò chuyện."]]}
 ]}
 };
 LEVELS.forEach(function(L){var m=MORE[L.id];if(m){L.lessons=L.lessons.concat(m.lessons);L.dialogs=m.dialogs;}else L.dialogs=[];});
