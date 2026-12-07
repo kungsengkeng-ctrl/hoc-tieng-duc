@@ -4,7 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Học tiếng Đức – Deutsch für Vietnamesen</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="theme-color" content="#d62230">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Học tiếng Đức – Deutsch für Vietnamesen">
+<meta property="og:description" content="Học tiếng Đức miễn phí bằng tiếng Việt: từ vựng có phát âm, hội thoại, ngữ pháp và luyện thi A1 – B2.">
+<meta property="og:locale" content="vi_VN">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23131a2a'/%3E%3Crect y='52' width='22' height='12' fill='%23000'/%3E%3Crect x='21' y='52' width='22' height='12' fill='%23dd0000'/%3E%3Crect x='42' y='52' width='22' height='12' fill='%23ffce00'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='34' fill='%23ffc83d' text-anchor='middle'%3E%C4%90%3C/text%3E%3C/svg%3E">
 <meta name="description" content="Học tiếng Đức bằng tiếng Việt: từ vựng, ngữ pháp và thông tin hữu ích từ A1 đến B2.">
 <style>
 /* Layout: eine zentrierte Spalte · Glas-Header · Hero-Karte mit Flaggenstreifen (Rot & Gold teilen sich DE und VN) · Stufen als 4er-Raster · Inhalte als ruhige Karten */
@@ -434,6 +439,88 @@ footer::before{content:"";position:absolute;left:50%;top:0;width:min(820px,100% 
 ::view-transition-new(root){animation:reveal .6s var(--ease)}
 @keyframes reveal{from{clip-path:circle(0 at var(--tx,100%) var(--ty,0))}to{clip-path:circle(150% at var(--tx,100%) var(--ty,0))}}
 
+/* =================== WEBSITE-LAYOUT (v10) =================== */
+body::after{display:none}
+main.wrap{background-image:none;max-width:960px;padding-top:clamp(40px,6vw,72px)}
+.shell{max-width:1160px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--fg);color:var(--bg);padding:10px 14px;border-radius:10px;font-weight:700}
+.skip:focus{top:12px}
+header.site .hrow{gap:16px;padding-block:12px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--fg);flex:none}
+.logo .mark{position:relative;overflow:hidden;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;padding-bottom:4px;font:800 1.2rem/1 var(--font-display);color:var(--gold);background:var(--flag-black);box-shadow:var(--shadow)}
+.logo .mark::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#000 0 33.3%,#dd0000 33.3% 66.6%,#ffce00 66.6%)}
+.logo b{display:block;font:800 1.06rem/1.15 var(--font-display);letter-spacing:-.01em}
+.logo small{display:block;color:var(--muted);font-size:.74rem;letter-spacing:.02em}
+.mainnav{display:flex;gap:2px}
+.mainnav a{padding:8px 12px;border-radius:10px;color:var(--muted);font-weight:600;font-size:.93rem;text-decoration:none;white-space:nowrap;transition:background .2s,color .2s}
+.mainnav a:hover{color:var(--fg);background:var(--surface-2)}
+.mainnav a[aria-current="true"]{color:var(--accent);background:var(--accent-soft)}
+header.site .search{flex:1 1 200px;max-width:320px;margin-left:auto}
+@media (max-width:1060px){.mainnav{display:none}}
+@media (max-width:620px){.logo small{display:none}}
+@media (max-width:460px){.logo .lt{display:none}}
+
+.landing{position:relative;overflow:hidden;padding:clamp(44px,7vw,96px) 0 clamp(48px,7vw,88px);border-bottom:1px solid var(--line);
+  background:radial-gradient(55% 75% at 88% 12%,color-mix(in srgb,var(--gold) 18%,transparent),transparent 70%),radial-gradient(45% 65% at 2% 100%,color-mix(in srgb,var(--accent) 12%,transparent),transparent 70%),var(--bg)}
+.lgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,6vw,80px);align-items:center}
+@media (max-width:880px){.lgrid{grid-template-columns:1fr}.lart{max-width:460px}}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:6px 12px}
+.landing h1{font:800 clamp(2.3rem,5.6vw,3.9rem)/1.05 var(--font-display);letter-spacing:-.035em;margin:18px 0 18px}
+.landing h1 em{font-style:normal;background:var(--grad-text);-webkit-background-clip:text;background-clip:text;color:transparent}
+.landing .lead{font-size:1.13rem;max-width:52ch;margin:0 0 28px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:14px;font-weight:700;text-decoration:none;border:1.5px solid transparent;transition:transform .25s var(--spring),box-shadow .25s,border-color .2s}
+.btn.primary{background:var(--grad);color:#fff;box-shadow:var(--glow)}
+.btn.ghost{background:var(--surface);color:var(--fg);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--accent)}
+.btn:hover{transform:translateY(-2px)}
+.landing .stats{border-top:0;padding-top:0;margin-top:30px}
+.lart{position:relative;justify-self:center;width:100%}
+.mock{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:26px;box-shadow:var(--shadow-lg);padding:30px 28px 26px;overflow:hidden;transform:rotate(1.5deg)}
+.mock::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:linear-gradient(90deg,var(--flag-black) 0 33.3%,var(--accent) 33.3% 66.6%,var(--gold) 66.6%)}
+.mtop{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:.82rem;font-weight:600}
+.mtag{background:var(--surface-2);border-radius:8px;padding:4px 10px;color:var(--fg)}
+.mword{font:800 clamp(2.1rem,4.6vw,2.9rem)/1.1 var(--font-display);letter-spacing:-.03em;margin:38px 0 6px}
+.mvi{color:var(--accent);font-weight:600;font-size:1.2rem;margin-bottom:24px}
+.mprog{margin-top:28px}
+.mprog small{color:var(--muted);font-size:.8rem}
+.mprog .qbar{margin:8px 0 0}
+.chip{position:absolute;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-weight:700;font-size:.88rem;box-shadow:var(--shadow-lg);animation:float 6s ease-in-out infinite}
+.chip.c1{top:-16px;right:-12px;color:var(--ok)}
+.chip.c2{bottom:-18px;left:-16px;animation-delay:-3s}
+@media (max-width:520px){.chip.c1{right:8px}.chip.c2{left:8px}}
+
+.features{padding-top:clamp(48px,7vw,88px)}
+.sech{font:800 clamp(1.6rem,3.6vw,2.3rem)/1.15 var(--font-display);letter-spacing:-.03em;margin:12px 0 8px}
+.secsub{color:var(--muted);max-width:62ch;margin:0 0 28px}
+.fgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media (max-width:980px){.fgrid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:540px){.fgrid{grid-template-columns:1fr}}
+.feat{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px 22px;box-shadow:var(--shadow);transition:transform .3s var(--spring),box-shadow .3s,border-color .2s}
+.feat:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+.feat .fi{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;font-size:1.45rem;background:linear-gradient(135deg,var(--accent-soft),var(--gold-soft))}
+.feat b{font:700 1.1rem/1.3 var(--font-display);margin-top:8px}
+.feat span:not(.fi){color:var(--muted);font-size:.93rem}
+.feat em{font-style:normal;color:var(--accent);font-weight:700;font-size:.9rem;margin-top:auto;padding-top:8px}
+
+.apphead .sech{margin-bottom:0}
+main .levels{margin-top:22px}
+.apphead .stats{margin-top:16px}
+.facts{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:10px 30px;margin-top:34px;padding-top:24px;border-top:1px solid var(--line)}
+@media (max-width:560px){.facts{grid-template-columns:1fr 1fr}}
+.facts b{display:block;font:800 1.6rem/1.1 var(--font-display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.facts span{color:var(--muted);font-size:.84rem}
+
+footer.site{margin-top:88px;background:var(--surface);border-top:1px solid var(--line);padding:52px 0 28px;color:var(--muted);font-size:.92rem}
+footer.site::before{display:none}
+.fcols{display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr;gap:32px}
+@media (max-width:780px){.fcols{grid-template-columns:1fr 1fr}.fbrand{grid-column:1/-1}}
+.fcols h4{margin:0 0 12px;color:var(--fg);font:700 .98rem/1.3 var(--font-display)}
+.fcols nav a{display:block;color:var(--muted);text-decoration:none;padding:4px 0}
+.fcols nav a:hover{color:var(--accent)}
+.fbrand p{margin:14px 0 0;max-width:42ch}
+.fbottom{display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:.84rem}
+
 /* =================== KOMFORT (v9) =================== */
 :root[data-fs="1"]{font-size:112.5%} :root[data-fs="1"] body{font-size:18.5px}
 :root[data-fs="2"]{font-size:125%} :root[data-fs="2"] body{font-size:20.5px}
@@ -477,9 +564,13 @@ kbd{font:600 .78rem/1 ui-monospace,monospace;background:var(--surface-2);border:
 <link rel="stylesheet" href="fonts.css">
 </head>
 <body>
-<header>
-  <div class="wrap hrow">
-    <div class="brand">Học tiếng Đức <span>· Deutsch lernen</span></div>
+<a class="skip" href="#hoc">Bỏ qua, đến phần học</a>
+<header class="site">
+  <div class="shell hrow">
+    <a class="logo" href="#top" aria-label="Học tiếng Đức – trang chủ"><span class="mark" aria-hidden="true">Đ</span><span class="lt"><b>Học tiếng Đức</b><small>Deutsch für Vietnamesen</small></span></a>
+    <nav class="mainnav" aria-label="Điều hướng chính">
+      <a href="#hoc" data-go="vocab">Từ vựng</a><a href="#hoc" data-go="talk">Hội thoại</a><a href="#hoc" data-go="gram">Ngữ pháp</a><a href="#hoc" data-go="exam">Luyện thi</a><a href="#hoc" data-go="rev">Ôn tập</a>
+    </nav>
     <div class="search">
       <input id="q" type="search" placeholder="Tìm từ: Arzt, bác sĩ…" aria-label="Tìm từ vựng tiếng Đức hoặc tiếng Việt" autocomplete="off">
       <div class="res" id="res" hidden></div>
@@ -489,16 +580,55 @@ kbd{font:600 .78rem/1 ui-monospace,monospace;background:var(--surface-2);border:
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <p class="big" lang="de">Hallo</p>
-    <p class="big-vi">Xin chào</p>
-    <h1>Học tiếng Đức từng bước, bằng tiếng Việt</h1>
-    <p class="lead">Từ vựng, ngữ pháp và thông tin hữu ích cho cuộc sống ở Đức, sắp xếp theo trình độ A1 đến B2. Bấm 🔊 để nghe phát âm.</p>
-    <button class="speak" data-say="Hallo" type="button" aria-label="Nghe từ Hallo">🔊 Nghe: Hallo</button>
-    <div class="stats" id="stats"></div>
-  </section>
+<section class="landing" id="top">
+  <div class="shell lgrid">
+    <div class="lcopy">
+      <span class="eyebrow">Miễn phí · Không quảng cáo · A1 – B2</span>
+      <h1>Học tiếng Đức <em>bằng tiếng Việt</em>, từng bước một.</h1>
+      <p class="lead">Từ vựng có phát âm, hội thoại thực tế, ngữ pháp dễ hiểu và bài luyện thi theo dạng đề Goethe – dành cho người Việt đang sống hoặc chuẩn bị sang Đức.</p>
+      <div class="ctas">
+        <a class="btn primary" href="#hoc" data-go="vocab">Bắt đầu học ngay →</a>
+        <a class="btn ghost" href="#hoc" data-go="exam">🎓 Luyện thi Goethe</a>
+      </div>
+      <div class="facts">
+        <div><b id="fW">–</b><span>từ &amp; câu có phát âm</span></div>
+        <div><b id="fL">–</b><span>bài học</span></div>
+        <div><b id="fD">–</b><span>hội thoại</span></div>
+        <div><b>A1–B2</b><span>luyện thi 4 kỹ năng</span></div>
+      </div>
+    </div>
+    <div class="lart">
+      <div class="mock">
+        <div class="mtop" aria-hidden="true"><span class="mtag">A2 · Đi lại</span><span>Thẻ 3 / 12</span></div>
+        <div class="mword" lang="de"><span class="art-der">der</span> Bahnhof</div>
+        <div class="mvi">nhà ga</div>
+        <button class="speak" data-say="der Bahnhof" type="button" aria-label="Nghe phát âm: der Bahnhof">🔊 Nghe phát âm</button>
+        <div class="mprog" aria-hidden="true"><small>Tiến độ bài học</small><div class="qbar"><i style="width:68%"></i></div></div>
+      </div>
+      <span class="chip c1" aria-hidden="true">✓ Đúng rồi!</span>
+      <span class="chip c2" aria-hidden="true">🔥 7 ngày liên tiếp</span>
+    </div>
+  </div>
+</section>
 
+<section class="features shell" aria-labelledby="featT">
+  <span class="eyebrow">Nội dung</span>
+  <h2 class="sech" id="featT">Mọi thứ bạn cần để học tiếng Đức</h2>
+  <p class="secsub">Sắp xếp theo trình độ châu Âu A1 đến B2. Tiến độ của bạn được lưu tự động trên trình duyệt – không cần đăng ký.</p>
+  <div class="fgrid">
+    <a class="feat" href="#hoc" data-go="vocab"><span class="fi">📚</span><b>Từ vựng có phát âm</b><span>Học bằng danh sách, thẻ ghi nhớ, trắc nghiệm và trò chơi der · die · das.</span><em>Học từ vựng →</em></a>
+    <a class="feat" href="#hoc" data-go="talk"><span class="fi">💬</span><b>Hội thoại thực tế</b><span>Ở tiệm bánh, bác sĩ, sở ngoại kiều, phỏng vấn xin việc – có chế độ luyện vai.</span><em>Nghe hội thoại →</em></a>
+    <a class="feat" href="#hoc" data-go="gram"><span class="fi">📐</span><b>Ngữ pháp dễ hiểu</b><span>Quy tắc ngắn gọn bằng tiếng Việt, bảng tóm tắt và câu ví dụ có phát âm.</span><em>Xem ngữ pháp →</em></a>
+    <a class="feat" href="#hoc" data-go="exam"><span class="fi">🎓</span><b>Luyện thi A1 – B2</b><span>Đọc, Nghe, Viết, Nói theo dạng đề Goethe, có giải thích từng đáp án.</span><em>Luyện thi →</em></a>
+  </div>
+</section>
+
+<main class="wrap" id="hoc">
+  <div class="apphead">
+    <span class="eyebrow">Khu học tập</span>
+    <h2 class="sech">Chọn trình độ và bắt đầu</h2>
+    <div class="stats" id="stats"></div>
+  </div>
   <nav class="levels" id="levels" aria-label="Trình độ"></nav>
   <p class="lvdesc" id="lvdesc"></p>
 
@@ -575,10 +705,24 @@ kbd{font:600 .78rem/1 ui-monospace,monospace;background:var(--surface-2);border:
     <div id="revBody"></div>
   </section>
 </main>
-<footer><div class="wrap">
-  <nav class="flinks" aria-label="Thông tin pháp lý"><a href="impressum.html">Impressum · Thông tin pháp lý</a><a href="datenschutz.html">Datenschutz · Bảo vệ dữ liệu</a></nav>
-  <p>Học tiếng Đức · phiên bản 9 · A1 – B2 · luyện thi A1 – B2 · Không thu thập dữ liệu cá nhân, không quảng cáo, không kết nối máy chủ bên thứ ba. Tiến độ chỉ được lưu trên trình duyệt của bạn.</p>
-</div></footer>
+<footer class="site">
+  <div class="shell fcols">
+    <div class="fbrand">
+      <a class="logo" href="#top"><span class="mark" aria-hidden="true">Đ</span><span class="lt"><b>Học tiếng Đức</b><small>Deutsch für Vietnamesen</small></span></a>
+      <p>Trang học tiếng Đức miễn phí cho người Việt. Không quảng cáo, không thu thập dữ liệu cá nhân – tiến độ chỉ được lưu trên trình duyệt của bạn.</p>
+    </div>
+    <nav aria-label="Học tập"><h4>Học tập</h4>
+      <a href="#hoc" data-go="vocab">Từ vựng</a><a href="#hoc" data-go="talk">Hội thoại</a><a href="#hoc" data-go="gram">Ngữ pháp</a><a href="#hoc" data-go="exam">Luyện thi</a><a href="#hoc" data-go="rev">Ôn tập</a>
+    </nav>
+    <nav aria-label="Trình độ"><h4>Trình độ</h4>
+      <a href="#hoc" data-lv="0">A1 · Sơ cấp 1</a><a href="#hoc" data-lv="1">A2 · Sơ cấp 2</a><a href="#hoc" data-lv="2">B1 · Trung cấp 1</a><a href="#hoc" data-lv="3">B2 · Trung cấp 2</a>
+    </nav>
+    <nav aria-label="Thông tin"><h4>Thông tin</h4>
+      <a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="https://github.com/kungsengkeng-ctrl/hoc-tieng-duc" rel="noopener">Mã nguồn trên GitHub</a>
+    </nav>
+  </div>
+  <div class="shell fbottom"><span>© 2026 Học tiếng Đức · phiên bản 10</span><span>Bài luyện thi tự soạn theo dạng đề, không phải đề thi chính thức.</span></div>
+</footer>
 <dialog class="set" id="setDlg" aria-labelledby="setT">
   <div class="sethead"><h2 id="setT">⚙️ Cài đặt</h2><button class="iconbtn" type="button" id="setX" aria-label="Đóng">✕</button></div>
   <div class="setbody">
@@ -1399,6 +1543,7 @@ function renderStats(){
   var kn=0;for(var k in KNOWN)if(KNOWN[k])kn++;
   var dn=0;LEVELS.forEach(function(L){dn+=L.dialogs.length;});
   $("stats").innerHTML='<div class="stat">Bài đã đạt (≥80%): <b>'+pass+'/'+tot+'</b></div><div class="stat">Từ đã thuộc: <b>'+kn+'</b> / '+words+'</div><div class="stat"><b>'+words+'</b> từ & câu · <b>'+dn+'</b> hội thoại</div>'+'<div class="stat">🔥 Chuỗi: <b>'+streak()+'</b> ngày</div><div class="stat">Hôm nay: <b>'+(DAYS[dkey()]||0)+'</b> / '+SET.goal+' lượt'+((DAYS[dkey()]||0)>=SET.goal?' ✓':'')+'</div>';
+  if($("fW")){$("fW").textContent=words;$("fL").textContent=tot;$("fD").textContent=dn;}
 }
 function renderLevels(){
   var nav=$("levels");nav.innerHTML="";
@@ -1414,6 +1559,7 @@ function renderLevels(){
 function renderSecs(){
   var bs=document.querySelectorAll(".sec");
   for(var i=0;i<bs.length;i++)bs[i].setAttribute("aria-selected",bs[i].dataset.sec===S.sec?"true":"false");
+  var na=document.querySelectorAll(".mainnav a");for(var n=0;n<na.length;n++)na[n].setAttribute("aria-current",na[n].dataset.go===S.sec?"true":"false");
   $("vocab").hidden=S.sec!=="vocab";$("talk").hidden=S.sec!=="talk";$("gram").hidden=S.sec!=="gram";$("info").hidden=S.sec!=="info";$("exam").hidden=S.sec!=="exam";$("rev").hidden=S.sec!=="rev";
   if(S.sec==="vocab")renderVocab();else{stopAll();if(S.sec==="gram")renderGram();else if(S.sec==="talk")renderTalk();else if(S.sec==="exam")renderExam();else if(S.sec==="rev")renderRev();else renderInfo();}
 }
@@ -1982,6 +2128,15 @@ $("hidevi").addEventListener("change",function(){S.hidevi=this.checked;saveState
 $("gOpen").addEventListener("click",function(){setAllGram(true);});
 $("gClose").addEventListener("click",function(){setAllGram(false);});
 document.querySelector(".speak").addEventListener("click",function(){say(this.getAttribute("data-say"));});
+/* Links mit data-go (Bereich) / data-lv (Stufe) im Kopf, Startbereich und Fuß */
+document.addEventListener("click",function(e){
+  var a=e.target.closest&&e.target.closest("a[data-go],a[data-lv]");if(!a)return;
+  e.preventDefault();
+  if(a.dataset.lv!=null){var lv=+a.dataset.lv;if(S.lv!==lv){S.lv=lv;S.les=0;S.mode="learn";}}
+  if(a.dataset.go)S.sec=a.dataset.go;
+  saveState();renderAll();
+  var h=$("hoc");if(h)h.scrollIntoView({behavior:"smooth",block:"start"});
+});
 $("pdf1").addEventListener("click",function(){savePdf([LS()],"tieng-duc-"+LV().id+"-"+LS().id+".pdf");});
 $("pdfLv").addEventListener("click",function(){savePdf(LV().lessons,"tieng-duc-"+LV().id+".pdf");});
 $("pdf1").hidden=false;$("pdfLv").hidden=false;
